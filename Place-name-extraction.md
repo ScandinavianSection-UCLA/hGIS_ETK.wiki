@@ -4,7 +4,7 @@ The data is organized in separate Excel files – one for each fieldtrip. The or
 
 **Place** – the places he stops at.	
  
-**Date **– what date he got to the place.	Only if mentioned.
+**Date**– what date he got to the place.	Only if mentioned.
 
 **Transport** – what means of transportation he used to get to the place. Only if mentioned.
 	
