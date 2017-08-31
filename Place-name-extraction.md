@@ -2,12 +2,20 @@ The data about Evald Tang Kristensen’s fieldtrips have been extracted from his
   
 The data is organized in separate Excel files – one for each fieldtrip. The original fields are:
 
-**Place** – the places he stops at.	 
+**Place** – the places he stops at.	
+ 
 **Date **– what date he got to the place.	Only if mentioned.
-**Transport** – what means of transportation he used to get to the place. Only if mentioned.	
+
+**Transport** – what means of transportation he used to get to the place. Only if mentioned.
+	
 **MO_Start** – the volume and page number for the start of the fieldtrip (X_XXX). Recorded with the first stop.	
+
 **MO_End** – the volume and page number for the end of the fieldtrip (X_XXX). Recorded with the first stop.	
+
 **Notes** – indications of how long he stayed at the place, if he has special company etc. Only if mentioned.
-**Sequence** – indicating the order of the stop. Whereas the sequence is clear when the data is in Excel file, the data is in a random order once imported into ArcMap. It is also important because the order of the stops needs to be specified by a field before generating the route he took between the stops (see # Network Analyst).
+
+**Sequence** – indicating the order of the stop. Whereas the sequence is clear when the data is in Excel file, the data is in a random order once imported into ArcMap. It is also important because the order of the stops needs to be specified by a field before generating the route he took between the stops (Network Analyst).
+
 **Db_start** – Stands for “Dairy Start”: Tang Kristensen has dairy notes that he took during his fieldtrips. Indicating what pages he wrote during the specific fieldtrips makes it easy to link the two sources of information. 
+
 **Db_end** – See “Db_start”.
