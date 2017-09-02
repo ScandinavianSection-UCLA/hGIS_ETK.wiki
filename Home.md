@@ -14,11 +14,11 @@ _Content, part one: generating the stop and route data_
 
 3. Extracting the routes
 
- 3.1 Creating the network dataset
+3.1 Creating the network dataset
 
- 3.2 Network Analyst
+       3.2 Network Analyst
 
- 3.3 Additions to the road network
+       3.3 Additions to the road network
 
 4. Aggregating the stops and route data
 
