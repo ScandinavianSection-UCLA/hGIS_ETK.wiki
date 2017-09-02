@@ -5,9 +5,13 @@ Here you find detailed descriptions of the different ArcMap procedures of this p
 _Content, part one: generating the stop and route data_
 
 1. Place name extraction
+
 2. Locating the stops
+
 	2.1 creating the address locator
+
 	2.2 Geocoding the place names
+
 3. Extracting the routes
 3.1 Creating the network dataset
 3.2 Network Analyst
